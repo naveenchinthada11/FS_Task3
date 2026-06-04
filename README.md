@@ -1,5 +1,3 @@
-# FS_Task3
-Backend Development &amp; Database Integration
 # PHP User Management System
 
 ## Overview
